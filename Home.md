@@ -5,7 +5,7 @@ The i6 communicated with a binary protocol rather than the textual protocol used
 
 Sometime around late March / early April, 2022 a firmware update became available for Haiku series fans which changed their protocol to be the same or similar to the i6.  People who updated their firmware found they could no longer control their fans with HomeKit/Homebridge.
 
-On a hunch @pponce ran the i6 plugin with his Haiku fan and it basically worked.  So we've been trying to make the "i6" plugin more of a generic Big Ass Fans plugin.
+On a hunch [@pponce](https://github.com/pponce) ran the i6 plugin with his Haiku fan and it basically worked.  So we've been trying to make the "i6" plugin more of a generic Big Ass Fans plugin.
 
 ### Bug Report Notes
 
