@@ -15,3 +15,6 @@ On a hunch [@pponce](https://github.com/pponce) ran the i6 plugin with his Haiku
 
 >>cannot reproduce
 
+* Occasionally HomeKit will briefly show the light (if equipped) or the fan auto switch (if configured) on even though they are actually off.
+
+>>reproducible with Haiku I on iOS 15.4.1
