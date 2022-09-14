@@ -7,8 +7,6 @@ Sometime around late March / early April, 2022 a firmware update became availabl
 
 On a hunch [@pponce](https://github.com/pponce) ran the i6 plugin with his Haiku fan and it basically worked.  So we've been trying to make the "i6" plugin more of a generic Big Ass Fans plugin.
 
->>reproducible with Haiku I on iOS 15.4.1
-
 ### Miscellaneous
 
 >If you wish, instead of entering your fan's IP address in the `"ip"` configuration field, you can use your fan's *fully qualified domain name*, which would be *hostname* _`.`_ *domain*.  Fan hostnames seem to be the fan's name (likely with punctation and spaces removed), followed by `-` and the last 3 octets of the MAC address.  So for example, **`"ip": "HaikuFan-FE:8D:90.local"`**, The idea that this is a naming convention is drawn from observing two fans' hostnames.  IF you can `ping` it, chances are you have it right.
