@@ -7,14 +7,6 @@ Sometime around late March / early April, 2022 a firmware update became availabl
 
 On a hunch [@pponce](https://github.com/pponce) ran the i6 plugin with his Haiku fan and it basically worked.  So we've been trying to make the "i6" plugin more of a generic Big Ass Fans plugin.
 
-### Bug Report Notes
-
-* debug level set for two fans produces output only for one of them
-
->>https://github.com/oogje/homebridge-i6-bigAssFans/issues/3#issuecomment-1094484617
-
->>cannot reproduce
-
 * Occasionally HomeKit will briefly show the light (if equipped) or the fan auto switch (if configured) on even though they are actually off.
 
 >>reproducible with Haiku I on iOS 15.4.1
